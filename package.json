@@ -1,0 +1,11 @@
+{
+  "name": "meeting-timezone-overlap-finder",
+  "version": "1.0.0",
+  "description": "Find meeting times that fit everyone's working hours across time zones.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
