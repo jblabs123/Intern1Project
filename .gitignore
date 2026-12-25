@@ -1,0 +1,11 @@
+# Project brief from the company (not part of the source)
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
