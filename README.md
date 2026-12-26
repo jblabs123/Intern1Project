@@ -118,3 +118,4 @@ They cover fixed and half-hour offsets, New York and Sydney DST, the spring-forw
 ## Tech
 
 HTML5, CSS3 (Grid and Flexbox, no framework), vanilla JavaScript (ES2020), `Intl.DateTimeFormat`, LocalStorage, and Node's test runner for unit tests. No dependencies and no API keys.
+# Intern1Project
